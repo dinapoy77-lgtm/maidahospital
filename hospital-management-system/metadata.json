@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management System",
+  "description": "Unified healthcare portal featuring a high-performance 'Clinical Command Center' for physicians with real-time patient queueing, structured consultation canvas, and integrated diagnostic ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
